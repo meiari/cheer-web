@@ -1,0 +1,65 @@
+{
+  "iyashi": {
+    "label": "癒し系",
+    "items": [
+      {
+        "file": "sample-01.wav",
+        "text": "ひと息ついて、\nゆっくりいこう"
+      },
+      {
+        "file": "sample-02.wav",
+        "text": "今日の小さな一歩を、\n大切にしよう"
+      },
+      {
+        "file": "sample-03.wav",
+        "text": "静かな時間も、\n大事にしてね"
+      },
+      {
+        "file": "sample-04.wav",
+        "text": "ここまで進んだね。\n少し休もう"
+      }
+    ]
+  },
+  "cool": {
+    "label": "クール",
+    "items": [
+      {
+        "file": "sample-01.wav",
+        "text": "落ち着いて、\n一つずつ進もう"
+      },
+      {
+        "file": "sample-02.wav",
+        "text": "急がなくていい。\n自分のペースで"
+      },
+      {
+        "file": "sample-03.wav",
+        "text": "準備ができたら、\n次の一歩へ"
+      },
+      {
+        "file": "sample-04.wav",
+        "text": "今日はここまで。\n続きはまた明日"
+      }
+    ]
+  },
+  "anime": {
+    "label": "アニメ",
+    "items": [
+      {
+        "file": "sample-01.wav",
+        "text": "小さな一歩、\n踏み出してみよう！"
+      },
+      {
+        "file": "sample-02.wav",
+        "text": "今日の挑戦に、\n拍手を送るよ！"
+      },
+      {
+        "file": "sample-03.wav",
+        "text": "ちょっと休んで、\nまた始めよう！"
+      },
+      {
+        "file": "sample-04.wav",
+        "text": "自分らしく、\n進んでいこう！"
+      }
+    ]
+  }
+}

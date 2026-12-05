@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+*.log
+.DS_Store
+test-results/
+playwright-report/
+private/
+raw-recordings/
+original-voice-packs/
