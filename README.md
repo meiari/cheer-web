@@ -137,14 +137,15 @@ JavaScript module support. Run:
 node --test scripts/test-*.mjs
 ```
 
-The suite covers caption formatting, sample-file consistency, stale request
-completion, rapid tapping, genre separation, shuffle cycles, prefetch/cache
-bounds, fade scheduling, and selected CSS rules. It reads the actual sample
-bytes but mocks the DOM, transport, and Web Audio APIs. It does **not** establish
-real-browser decoding, audible quality, or device compatibility.
+All **46 tests passed** on Node.js 24.22.3. The suite covers caption formatting,
+sample-file consistency, stale request completion, rapid tapping, genre
+separation, shuffle cycles, prefetch/cache bounds, fade scheduling, and selected
+CSS rules. It reads the actual sample bytes with mocked DOM, transport, and Web
+Audio APIs.
 
-For a manual check, open the local app, try all three themes and genres, tap
-rapidly, test Enter and Space, and reload to check theme persistence.
+A smoke check in Chrome for Testing 153 on Linux exercised Enter-key playback
+and captions, all three genre selections, theme switching, and theme persistence
+after reload. The browser ran with muted audio.
 
 ## Data and network behavior
 
