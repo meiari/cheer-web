@@ -6,8 +6,8 @@ quiet visual themes.
 
 **Status: experimental personal project.** This source edition includes
 synthesized demo tones and sample captions. The tones are not spoken voices.
-The generated voice recordings used by the hosted experience are not distributed
-with this repository.
+The [public Cheer site](https://cheer.meiari.com/) uses generated voice
+recordings, which are excluded from this source release.
 
 ## Why I built it
 
